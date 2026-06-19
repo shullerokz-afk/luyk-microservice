@@ -1,0 +1,17 @@
+{
+  "name": "luyk-microservice",
+  "version": "1.0.0",
+  "description": "микросервис про жильцов домов",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22 <24"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
